@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<head>
+    <html lang="en">
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre a Innova-Clínica Médica</title>
+    <link rel="stylesheet" href="base.css">
+  <style>
+    html, body {
+       margin: 0;
+       font-family: Arial, sans-serif;
+    }
+    body {
+       background-color: rgb(19, 18, 18);
+       display: flex;
+       justify-content: center;
+    }
+    .wrapper {
+       width: 1200px;
+       display: flex;
+       margin: 0 auto;
+       background-color: rgb(250, 249, 250);
+       border-radius: 20px;
+       overflow: hidden;
+    }
+    .main {
+       display: flex;
+       flex-flow: column;
+       width: 85%;
+    }
+    .menu {
+       width: 15%;
+       background-color: rgb(5, 102, 119);
+       padding: 10px 20px 0px;
+       display: flex;
+       min-height: 100vh;
+       justify-content: center;
+       align-items: center;
+    }
+    .menu ul {
+       list-style: none;
+       padding: 0;
+       margin: 0;
+       text-align: center;
+    }
+    .menu li {
+       margin: 15px 0;
+    }
+    .menu a {
+       display: block; 
+       padding: 12px 18px;
+       color: white;
+       text-decoration: none;
+       font-size: 18px;
+       font-weight: bold;
+       border-radius: 8px;
+       transition: all 0.3s ease;
+    }
+    .menu a:hover {
+       background-color: rgb(4, 76, 88); 
+       text-align: center;
+    }
+    .header {
+        background-color: rgb(4, 76, 88);
+        min-height: 10px;
+    }
+    .header h1 {
+        flex: 1;
+        text-align: center;
+        color: white; 
+        font-size: 40px;
+    }
+    .header p {
+        flex: 1;
+        text-align: center;
+        color: #fff;
+        font-size: 20px;
+        font-family: georgia;
+    }
+    .header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      margin-bottom: 15px;
+      float: left;
+    }
+    .content {
+       background-color: rgb(248, 246, 246);
+       min-height: 320px;
+       padding: 20px;
+    }
+    .footer {
+      background-color: rgb(4, 76, 88);
+      min-height: 160px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      flex-direction: column;
+      gap: 1px;
+    }
+  </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <ul>
+                <li><a href="mainpage.html">Página Principal</a></li>
+                <li><a href="about.html">Sobre a nossa Clínica</a></li>
+                <li><a href="time.html">Horário de Atendimento</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="data:image/png;base64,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"/>
+                <h1>Innova-Clínica Médica</h1>
+                <p> Mais que um tratamento, um cuidado que transforma vidas!</p>
+            </div>
+    
+            <div class="content">
+              <div id="Sobre a Clínica"></div>
+              <h2><i>Sobre a nossa Clínica🩺</i></h2>
+                <p><strong>Nossa clínica</strong> oferece diversos <strong>tratamentos voltados para o bem-estar físico e mental</strong> dos pacientes.</p>
+                <P>Entre os principais estão as <strong>consultas de clínica geral,</strong> que auxiliam no <strong>diagnóstico e prevenção de doenças.</strong></P>
+                <p>Também são oferecidos <strong>atendimentos especializados, como cardiologia, dermatologia, ginecologia e pediatria.</strong></p>
+                <p>Tratamentos de <strong>fisioterapia e reabilitação</strong> ajudam na <strong>recuperação de lesões</strong> e na melhoria da qualidade de vida.</p>
+                <p><strong>Além disso, a clínica disponibiliza exames laboratoriais e de imagem para apoiar diagnósticos precisos.</strong></p>
+                <p>O objetivo é proporcionar cuidados completos, unindo prevenção, tratamento e acompanhamento contínuo.</p> 
+            </div>
+    
+            <div class="footer">
+                <p> Telefone de Contato: (45)77762-0022</p>
+                <p>&copy; Innova-Clínica Médica | Todos os direitos reservados</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
